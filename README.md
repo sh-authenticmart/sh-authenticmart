@@ -1,4 +1,4 @@
-## ✨Grand Welcome in Authentic Mart✨ Web page ✨?
+## ✨Grand Welcome in Authentic Mart✨ Web page ✨
 
 <!--
 **sh-authenticmart/sh-authenticmart** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
